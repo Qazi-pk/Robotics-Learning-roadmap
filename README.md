@@ -26,6 +26,8 @@ Welcome to the **Robotics Learning Roadmap**, a complete 3-month project designe
 - **Week 11:** Reinforcement Learning for Robotics  
 - **Week 12:** Final Project Showcase
 
+**Week 10 companion.** [BotsTest](https://botstest.com/) offers a [tabletop arm roadmap](https://botstest.com/roadmaps/learn/first-tabletop-arm/) for defining a reachable pick-and-place task, checking workspace and calibration, and documenting a completed sequence.
+
 ---
 
 ## 📚 Learning Goals
